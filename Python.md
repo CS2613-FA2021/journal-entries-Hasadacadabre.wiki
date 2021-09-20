@@ -1,7 +1,7 @@
 ### Day 3 Update:
 Relearning basic Python at the beginning
 
-Arrays work a lot nicer in Python, they act like a stack:
+Arrays work a lot nicer in Python, they have built-in functions:
 ```python
 self.Dog.append(newDog)
 
