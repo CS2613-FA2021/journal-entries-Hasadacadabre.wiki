@@ -11,7 +11,7 @@ return self.Dog.pop()
 
 Day 4:
 Learning more about arrays.
-\n Ex:
+<br/>Ex:
 ```python
 self.Dog.remove
 ```
