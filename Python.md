@@ -1,6 +1,6 @@
 ## [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Syntax-and-Semantics)
 ## [Data Structures and Libraries](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Data-Structures-and-Libraries)
-## [Supported Paradigms]()
+## [Supported Paradigms](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Supported-Paradigms)
 ## [Under the Hood]()
 
 
