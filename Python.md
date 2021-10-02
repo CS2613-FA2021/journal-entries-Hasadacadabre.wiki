@@ -1,3 +1,9 @@
+# [Syntax and Semantics](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Syntax-and-Semantics)
+# [Data Structures and Libraries]()
+# [Supported Paradigms]()
+# [Under the Hood]()
+
+
 ### Day 3 Update:
 Relearning basic Python at the beginning
 
