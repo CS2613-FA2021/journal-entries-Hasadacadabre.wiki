@@ -1,7 +1,7 @@
 Python is a high-level programming language because of abstraction.
 The language support Object-oriented programming 
 
-## Python's programming paradigms
+## _Python's programming paradigms:_
 Python supports four main paradigms: imperative, functional, procedural, and object-oriented. Imperative programming uses statements to change the program's state. It is a trade-off for quick and simple coding, but slower and sequencing step by step. This cannot be used for complex computations.
 
 ### Functional programming paradigm:
