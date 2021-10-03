@@ -16,7 +16,7 @@ Object-oriented programming is a programming paradigm in which the structure of 
 ### Logical programming paradigm:
 This programming paradigm is still not supported in the newest version of python.
 
-Python is not a declarative programming language like SQL, but it can be used similarly with Domain-Specific APIs.
+Python is not a **declarative** programming language like SQL, but it can be used similarly with Domain-Specific APIs.
 
 
 ## _Inheritance and data passing:_
