@@ -27,8 +27,8 @@ Python passes data by object reference. This is different from passing by refere
 ### Pythons typing
 statically typed languages require a variable to have a type and an object. In dynamically typed languages, variables only require an object. Python is a dynamically typed language because variables can be of unrelated or "any" type as well as standard typings.
 
-`x = 5  
-str = "Hello World!"`
+`x = 5`  
+`str = "Hello World!"`
  
 ### Inheritance
 Python uses polymorphism for a common function name to be used by different types. This can be used, for example, in object-oriented programming. Python also supports multiple inheritances, inheriting attributes and methods from more than one class.
