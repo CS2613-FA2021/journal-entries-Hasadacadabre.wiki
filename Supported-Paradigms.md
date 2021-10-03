@@ -19,7 +19,7 @@ This programming paradigm is still not supported in the newest version of python
 Python is not a declarative programming language like SQL, but it can be used similarly with Domain-Specific APIs.
 
 
-_## Inheritance and data passing:_
+## _Inheritance and data passing:_
 
 ### Parameter passing
 Python passes data by object reference. This is different from passing by reference or by value, in python, a function and a caller will use the same object in memory, but access it through different variables.
