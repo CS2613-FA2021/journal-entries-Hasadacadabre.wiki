@@ -2,8 +2,8 @@ JavaScript uses two types of values: fixed values (literals), and variable value
 
 ### Literals
 Representing numbers with or without decimals:<br/>
-`10.50`<br/>
-`1001`<br/><br/>
+`987.421`<br/>
+`12345`<br/><br/>
 And Strings:<br/>
 `"Hello World"`<br/>
 `'Hello World'`<br/>
