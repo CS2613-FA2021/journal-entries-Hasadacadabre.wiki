@@ -6,4 +6,4 @@ Representing numbers with or without decimals:<br/>
 `1001`<br/><br/>
 And Strings:<br/>
 `"Hello World"`<br/>
-`'Hello World"`<br/>
+`'Hello World'`<br/>
