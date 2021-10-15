@@ -1,9 +1,9 @@
 JavaScript uses two types of values: fixed values (literals), and variable values (variables).
 
 ### Literals
-Representing numbers with or without decimals:
-`10.50`
+Representing numbers with or without decimals:<br/>
+`10.50`<br/>
 `1001`
-And Strings:
-`"Hello World"`
+And Strings:<br/>
+`"Hello World"`<br/>
 `'Hello World"`
