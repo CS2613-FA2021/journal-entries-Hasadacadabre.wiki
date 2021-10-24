@@ -14,14 +14,15 @@ function Foo(){
    return Doo;
 }
 ```
-      
+-This simple function, when called, performs 1+1.
+With JavaScripts functions, it is imperative to use immutable data structures as well as pure functions.   
 
 
 ### Procedural programming paradigm:
 
 
 ### Object-oriented programming paradigm:
-
+JavaScript also supports object-oriented programming. Object-oriented programming consists of classes that contain attributes, data, and code. OOP allows for structured code, readability, and data hiding. Classes also allow the declaration of methods to perform certain tasks.
 
 ### Logical programming paradigm:
 
