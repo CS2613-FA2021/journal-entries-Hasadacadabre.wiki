@@ -14,7 +14,7 @@ function Foo(){
    return Doo;
 }
 ```
--This simple function, when called, performs 1+1.
+-This simple function, when called, performs 1+1.<br/>
 With JavaScripts functions, it is imperative to use immutable data structures as well as pure functions.   
 
 
