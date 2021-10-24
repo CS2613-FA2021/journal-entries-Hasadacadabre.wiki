@@ -17,15 +17,15 @@ function Foo(){
 -This simple function, when called, performs 1+1.<br/><br/>
 With JavaScripts functions, it is imperative to use immutable data structures as well as pure functions.   
 
-
-### Procedural programming paradigm:
-
-
 ### Object-oriented programming paradigm:
 JavaScript also supports object-oriented programming. Object-oriented programming consists of classes that contain attributes, data, and code. OOP allows for structured code, readability, and data hiding. Classes also allow the declaration of methods to perform certain tasks.
 
-### Logical programming paradigm:
+### Procedural programming paradigm:
+JavaScript can implement both procedural and object-oriented programming. This allows for the program to be broken down into functions and subroutines to be executed step by step, reducing the need to repeat code.
 
+<br/><br/><br/>
+
+Javascript can be both declarative and imperative. Functional programming is a declarative paradigm and procedural programming is an imperative paradigm. Imperative programming can be easily understood and is the preferred style for beginners. Declarative programming requires the user to know exactly what they want to do first. It allows for readable code with good use of variable names.
 
 ## _Inheritance and data passing:_
 
