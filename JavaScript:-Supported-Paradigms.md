@@ -11,12 +11,8 @@ function Foo(){
    function Doo(){
       num +=1;
    }
+   return Doo;
 }
-function exec(){
-   let inner = Foo();
-   inner;
-}
-exec();
 ```
       
 
