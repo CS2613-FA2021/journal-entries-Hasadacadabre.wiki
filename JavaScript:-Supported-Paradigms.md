@@ -4,7 +4,7 @@ JavaScript is a multi-paradigm programming language.
 
 
 ### Functional programming paradigm:
-JavaScript supports functional programming with the ability to define functions with closures and lambdas. Closures give you access to outer functions in the inner current function.
+Javascript supports functional programming with the ability to define functions with closures and lambdas. Closures give you access to outer functions in the inner current function.
 ```javascript
 function Foo(){
    let num = 1;
@@ -15,7 +15,7 @@ function Foo(){
 }
 ```
 -This simple function, when called, performs 1+1.<br/><br/>
-With JavaScripts functions, it is imperative to use immutable data structures as well as pure functions.   
+With Javascripts functions, it is imperative to use immutable data structures as well as pure functions.   
 
 ### Object-oriented programming paradigm:
 JavaScript also supports object-oriented programming. Object-oriented programming consists of classes that contain attributes, data, and code. OOP allows for structured code, readability, and data hiding. Classes also allow the declaration of methods to perform certain tasks.
@@ -31,10 +31,10 @@ Javascript can be both declarative and imperative. Functional programming is a d
 
 
 ### Parameter passing
-
+Javascript always passes function arguments by value, therefore, any changes made to the arguments in the function don't affect outside the function.
 
 ### Pythons typing
-
+Javascript is a dynamic typing language. Variables do not need to be declared with a typing and can be changed later in the program.
  
 ### Inheritance
-
+With object-oriented programming, Javascript supports polymorphism and inheritance seeing as they are core concepts of OOP.
