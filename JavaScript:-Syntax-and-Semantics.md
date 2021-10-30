@@ -23,4 +23,4 @@ Variables defined with let cannot be Redeclared, they must be declared before be
 Variables defined with const cannot be Redeclared, be Reassigned, and have Block Scope
 <br/>
 ### var:
-    Variables are meant to store data values. They can be redeclared at any time.
+Variables are meant to store data values. They can be redeclared at any time.
