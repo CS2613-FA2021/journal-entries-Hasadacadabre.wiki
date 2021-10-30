@@ -14,6 +14,6 @@ let string = 'Hello world';
 const car = ["Toyota", 2010];
 var count = 0;
 ```
-let:
-const:
+let:</br>
+const:</br>
 var:
