@@ -26,7 +26,7 @@ Variables defined with const cannot be Redeclared, be Reassigned, and have Block
 Variables are meant to store data values. They can be redeclared at any time.
 ## Operators:
 Javascript uses the arithmetic operators: <br/>
-+ - * / =
+"+ - * / ="
 ## Comments:
 To create a comment in Javascript, the scripter must use "//". For Example:
 ```javascript
