@@ -32,9 +32,9 @@ To create a comment in Javascript, the scripter must use "//" or may also use "/
 ```javascript
 //This comment works on one line.
 var count = 0;
+
 /* this comment works over multiple lines
 
 var count = 0;
-
 */
 ```
