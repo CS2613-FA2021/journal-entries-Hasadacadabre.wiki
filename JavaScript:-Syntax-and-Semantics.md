@@ -14,6 +14,23 @@ let string = 'Hello world';
 const car = ["Toyota", 2010];
 var count = 0;
 ```
-let:</br>
-const:</br>
+let:
+Variables defined with let cannot be Redeclared.
+
+Variables defined with let must be Declared before use.
+
+Variables defined with let have Block Scope.<br/>
+const:
+Variables defined with const cannot be Redeclared.
+
+Variables defined with const cannot be Reassigned.
+
+Variables defined with const have Block Scope.<br/>
 var:
+    Using var
+    Using let
+    Using const
+
+This chapter uses var.
+
+The let and const keywords are explained in the next chapters.
