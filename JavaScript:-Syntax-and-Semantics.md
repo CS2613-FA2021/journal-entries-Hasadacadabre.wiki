@@ -9,6 +9,7 @@ And Strings:<br/>
 `'Hello World'`<br/>
 
 ## Variable Typing
+
 Variables can be untyped or typed. 
 There are three types:
 ```javascript
@@ -24,6 +25,11 @@ Variables defined with const cannot be Redeclared, be Reassigned, and have Block
 <br/>
 ### var:
 Variables are meant to store data values. They can be redeclared at any time.
+Javascript is also case sensitive:
+```javascript
+var newCar = "toyota";
+var newcar = "Mazda";
+```
 ## Operators:
 Javascript uses the arithmetic operators: <br/>
 "+ - * / ="
