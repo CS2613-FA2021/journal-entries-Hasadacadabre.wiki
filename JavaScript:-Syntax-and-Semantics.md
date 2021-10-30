@@ -7,3 +7,13 @@ Representing numbers with or without decimals:<br/>
 And Strings:<br/>
 `"Hello World"`<br/>
 `'Hello World'`<br/>
+Variables can be untyped or typed. 
+There are three types:
+```javascript
+let string = 'Hello world';
+const car = ["Toyota", 2010];
+var count = 0;
+```
+let:
+const:
+var:
