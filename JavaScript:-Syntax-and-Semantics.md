@@ -7,6 +7,8 @@ Representing numbers with or without decimals:<br/>
 And Strings:<br/>
 `"Hello World"`<br/>
 `'Hello World'`<br/>
+
+## Variable Typing
 Variables can be untyped or typed. 
 There are three types:
 ```javascript
