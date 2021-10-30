@@ -7,5 +7,5 @@ Dynamic typing consists of the primitive values:
 * Number type
 * BigInt type
 * String type
-* Symbol type
+Symbol type
 Objects, Dates, Arrays
