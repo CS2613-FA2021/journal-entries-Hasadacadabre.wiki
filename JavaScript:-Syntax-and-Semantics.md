@@ -20,16 +20,7 @@ var count = 0;
 Variables defined with let cannot be Redeclared, they must be declared before being used, and have Block scope
 <br/>
 ### const:
-Variables defined with const cannot be Redeclared.
-
-Variables defined with const cannot be Reassigned.
-
-Variables defined with const have Block Scope.<br/>
+Variables defined with const cannot be Redeclared, be Reassigned, and have Block Scope
+<br/>
 ### var:
-    Using var
-    Using let
-    Using const
-
-This chapter uses var.
-
-The let and const keywords are explained in the next chapters.
+    Variables are meant to store data values. They can be redeclared at any time.
