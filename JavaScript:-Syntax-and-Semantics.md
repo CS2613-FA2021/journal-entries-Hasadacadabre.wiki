@@ -28,7 +28,13 @@ Variables are meant to store data values. They can be redeclared at any time.
 Javascript uses the arithmetic operators: <br/>
 "+ - * / ="
 ## Comments:
-To create a comment in Javascript, the scripter must use "//". For Example:
+To create a comment in Javascript, the scripter must use "//" or may also use "/*" with "*/" to close the comment. For Example:
 ```javascript
-//This script is made for fun.
+//This comment works on one line.
+var count = 0;
+/* this comment works over multiple lines
+
+var count = 0;
+
+*/
 ```
