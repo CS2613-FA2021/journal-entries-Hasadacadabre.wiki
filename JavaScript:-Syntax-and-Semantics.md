@@ -17,11 +17,8 @@ const car = ["Toyota", 2010];
 var count = 0;
 ```
 ### let:
-Variables defined with let cannot be Redeclared.
-
-Variables defined with let must be Declared before use.
-
-Variables defined with let have Block Scope.<br/>
+Variables defined with let cannot be Redeclared, they must be declared before being used, and have Block scope
+<br/>
 ### const:
 Variables defined with const cannot be Redeclared.
 
