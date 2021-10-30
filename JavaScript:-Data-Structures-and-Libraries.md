@@ -1,4 +1,3 @@
-## Libraries
 ## Data Structures
 Dynamic typing consists of the primitive values:
 * Boolean type
@@ -9,4 +8,14 @@ Dynamic typing consists of the primitive values:
 * String type
 * Symbol type
 
-Objects, Dates, Arrays
+### Objects
+contain attributes. In Javascript, they use the "constructor" method to initialize the instance variables.
+
+### Arrays
+Can be declared as static or dynamically typed.
+Uses the `.push` method to add an element to the end of the array.
+
+### Maps and Sets
+Maps associate a value to an object, whereas sets represent a set of objects.
+
+## Libraries
