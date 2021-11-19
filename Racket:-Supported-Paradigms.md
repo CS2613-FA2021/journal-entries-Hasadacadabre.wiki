@@ -24,7 +24,7 @@
 ### Parameter passing
 
 
-### Pythons typing
+### Variable typing
 
  
 ### Inheritance
