@@ -4,4 +4,4 @@
 ## [Under the Hood](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Racket:-Under-the-Hood)
 
 
-[_See my references_](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/JavaScript-References)
+[_See my references_](https://github.com/CS2613-FA2021/journal-entries-Hasadacadabre/wiki/Racket-References)
