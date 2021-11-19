@@ -1,4 +1,3 @@
-JavaScript is a multi-paradigm programming language.
 
 ## _Racket's programming paradigms:_
 
