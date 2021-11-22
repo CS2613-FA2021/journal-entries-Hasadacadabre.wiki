@@ -26,6 +26,6 @@ Uses the basic typings:
 Map, call, sort, filter, foldl, are a few higher order functions as well as lambda (x).
 A lambda expression creates a function with form:
 ```racket
-(lambda(;arg-id ...)
-  ;body  ...)
+(lambda(arg-id ...)
+  body  ...)
 ```
