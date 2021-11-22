@@ -22,3 +22,10 @@ Uses the basic typings:
 * Char
 * Integer
 * Boolean
+## Higher order function
+Map, call, sort, filter, foldl, are a few higher order functions as well as lambda (x).
+A lambda expression creates a function with form:
+```racket
+(lambda(;arg-id ...)
+  ;body  ...)
+```
