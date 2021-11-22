@@ -5,7 +5,7 @@ Racket is mostly a functional programming language, therefore, defining methods/
 
 ;a simple function which takes input "num" and adds 1 to it
 (define (foo num)
-  (+ num 1)
+  (+ num 1) 
 
 ;a function with two inputs, if the integers equal then it displays a message
 (define (foo num num2)
@@ -13,3 +13,12 @@ Racket is mostly a functional programming language, therefore, defining methods/
    [(eq? num num2) "number 1 equals number 2"]
    [else #f]))
 ```
+These examples demonstrate how to make define a function, how to declare a list, how mathematical operations are structured, and an example of a condition.
+<br/>
+Racket also uses loops such as for loops, for/list, for/vector, etc. 
+<br/> 
+Uses the basic typings: 
+* String
+* Char
+* Integer
+* Boolean
