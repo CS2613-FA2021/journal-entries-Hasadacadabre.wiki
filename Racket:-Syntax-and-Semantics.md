@@ -4,4 +4,8 @@ Racket is mostly a functional programming language, therefore, defining methods/
 
 (define (foo num)
   (+ num 1)
+
+(define (foo num num2)
+  (cond
+   [(eq? num num2) "number 1 equals number 2"]))
 ```
