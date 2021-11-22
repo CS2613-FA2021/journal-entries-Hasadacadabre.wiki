@@ -14,7 +14,7 @@ Racket is mostly a functional programming language, therefore, defining methods/
    [else #f]))
 ```
 These examples demonstrate how to make define a function, how to declare a list, how mathematical operations are structured, and an example of a condition.
-<br/>
+<br/><br/>
 Racket also uses loops such as for loops, for/list, for/vector, etc. 
 <br/> 
 Uses the basic typings: 
