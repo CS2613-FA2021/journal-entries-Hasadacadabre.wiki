@@ -10,4 +10,4 @@ lists are one of the most common data structures used in Racket. Construction li
 ```racket
 (define apple (list "sweet" "rotting" "red"))
 ```
-
+Functions such as (map, findf, list-ref) are ways to iterate, search, or reference an element in a list. Although since lists are immutable it is difficult to insert, update, delete, or append elements in lists.
