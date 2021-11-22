@@ -21,7 +21,7 @@ Uses the basic typings:
 * String
 * Char
 * Integer
-* Boolean
+* Boolean <br/>
 Racket also uses more specific and complex typings.
 ## Higher order function
 Map, call, sort, filter, foldl, are a few higher order functions as well as lambda (x).
