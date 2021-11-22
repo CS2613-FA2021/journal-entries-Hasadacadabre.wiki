@@ -10,13 +10,13 @@ Most of rackets problems are handled in functional programming. Pure functions a
 ### Object-oriented programming paradigm:
 Racket supports object-oriented programming, but mostly GUI code can use it properly. Regardless, Racket can pass a class to a function, return a class from a method, store one in a data structure, and also retrieve it from that structure.
 
-### imperative programming paradigm:
+### Imperative programming paradigm:
 Functional programming generally is a contrast to imperative programming, but with Racket there are exceptions. imperative programming is a program that constantly modifies values of variables, 
 
-### logical programming:
+### Logical programming:
 Racket has access to three programming languages: Racklog, Datalog, and a miniKanren port.
 
-### meta programming
+### Meta programming
 Metaprogramming separates a debugging program from a source program. This protects the source program as well as, allows the user to interact with the debugging interface.
 
 <br/>
