@@ -14,6 +14,10 @@ Racket supports object-oriented programming, but mostly GUI code can use it prop
 Functional programming generally is a contrast to imperative programming, but with Racket there are exceptions. imperative programming is a program that constantly modifies values of variables, 
 
 ### logical programming:
+Racket has access to three programming languages: Racklog, Datalog, and a miniKanren port.
+
+### meta programming
+Metaprogramming separates a debugging program from a source program. This protects the source program as well as, allows the user to interact with the debugging interface.
 
 <br/>
 
@@ -23,10 +27,10 @@ Functional programming generally is a contrast to imperative programming, but wi
 
 
 ### Parameter passing
-
+Racket follows the same passing rules as Java and many other languages, call by value/pass by reference.
 
 ### Variable typing
-
+Typed Racket is a statically typed programming language. It uses the basic types: String, Char, Integer, and boolean values. Racket also has complex specific typings for example: float numbers or complex numbers.
  
 ### Inheritance
-
+Since Racket supports object-oriented programming, it also supports inheritance, overriding, augmenting, and interfaces. However, Typed Racket does not support polymorphism in local type inference algorithms.
