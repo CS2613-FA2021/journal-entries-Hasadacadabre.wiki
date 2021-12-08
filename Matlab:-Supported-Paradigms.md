@@ -11,8 +11,8 @@ Matlab supports object-oriented programming. Object-oriented programming allows 
 
 ### Procedural programming paradigm:
 Matlab focused originally more on procedural programming for numerical computations. Procedural programming executes code step by step to achieve the desired state.
-
 <br/>
+
 ## _Inheritance and data passing:_
 
 
