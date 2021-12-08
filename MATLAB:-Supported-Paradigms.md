@@ -7,7 +7,7 @@ MATLAB is a high-level multi-paradigm computing language used for data analysis 
 Since MATLAB is a computational language, it is meant to be used more procedural and functional. Recently MATLAB has branched into object-oriented programming. 
 
 ### Object-oriented programming paradigm:
-MATLABsupports object-oriented programming. Object-oriented programming allows for code to be organized into classes with their respective attributes. Each class may also contain methods, blocks of code containing operations to be performed, and events, blocks of code that send messages when something changes in the class.
+MATLAB supports object-oriented programming. Object-oriented programming allows for code to be organized into classes with their respective attributes. Each class may also contain methods, blocks of code containing operations to be performed, and events, blocks of code that send messages when something changes in the class.
 
 ### Procedural programming paradigm:
 MATLAB focused originally more on procedural programming for numerical computations. Procedural programming executes code step by step to achieve the desired state.
